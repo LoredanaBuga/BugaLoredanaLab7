@@ -13,7 +13,7 @@
                 <local:ValidationBehavior/>
             </Editor.Behaviors>
         </Editor>
-
+        <Picker x:Name="ShopPicker" Title="Enter Shop Name"/>
         <Grid>
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="*" />
